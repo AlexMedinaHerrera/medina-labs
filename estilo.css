@@ -21,3 +21,7 @@ a { color: var(--teal); }
 .lang { margin-top: 64px; padding-top: 28px; border-top: 1px solid var(--line); }
 footer { margin-top: 64px; color: var(--muted); font-size: 14px; }
 footer a { color: var(--muted); }
+.yt { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; margin-top: 56px; padding: 18px 22px;
+  border: 1px solid var(--line); border-radius: 16px; }
+.yt img { display: block; width: 210px; height: auto; }
+.yt p { margin: 0; flex: 1; min-width: 260px; font-size: 15px; color: var(--muted); }
